@@ -17,6 +17,6 @@ Materiales | Cantidad
 [Bateria Li-Po 7,4v 300mAh](https://hobbyking.com/es_es/turnigy-nano-tech-300mah-2s-45-90c-lipo-pack.html?countrycode=ES&gclid=Cj0KCQjwo-aCBhC-ARIsAAkNQit6YcuRo1StAD3ufEV43FD_Sv0yGTwpcxvwnYc1tI2yqc1Vh2glu2kaArKzEALw_wcB&gclsrc=aw.ds) | x1
 [Fuente de alimentacion regulable DC-DC LM2596](https://es.aliexpress.com/item/4000064597454.html?spm=a2g0o.productlist.0.0.3a337cd1Sf4trw&algo_pvid=8193faed-0f85-4e60-8bdc-c51024a14786&algo_expid=8193faed-0f85-4e60-8bdc-c51024a14786-1&btsid=2100bddd16183030584366774eb763&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_) | x1
 [Interruptor ON - OFF](https://es.aliexpress.com/item/33012530737.html?spm=a2g0o.productlist.0.0.524f4324izZir6&algo_pvid=5ac6ba28-3fd4-4be5-974a-6033bd87c371&algo_expid=5ac6ba28-3fd4-4be5-974a-6033bd87c371-16&btsid=0b0a0ac216183032573301011eaabc&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_) | x1
-
+[Conector USB hembra](https://es.aliexpress.com/item/32265708803.html?spm=a2g0o.productlist.0.0.b8645ecbIbHbwM&algo_pvid=67d503b7-de3c-40d4-9d07-8399bc2f8311&algo_expid=67d503b7-de3c-40d4-9d07-8399bc2f8311-2&btsid=0b0a0ac216183082606417298eaa9b&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_) | x1
 
 
