@@ -14,3 +14,9 @@ Materiales | Cantidad
 [Icezum Alhambra II](https://alhambrabits.com/buy/) | x1
 [Motor de 6v a 1500rpm con reductor 1:10 ](https://es.aliexpress.com/item/32922112793.html) | x2
 [TB6612FNG Driver de los motores](https://es.aliexpress.com/item/1005001525289271.html?spm=a2g0o.productlist.0.0.5452310cXcyy9F&algo_pvid=2d4192c7-c8ee-4afb-bdb5-819bb0f8bd08&algo_expid=2d4192c7-c8ee-4afb-bdb5-819bb0f8bd08-1&btsid=2100bb4716183026320176522e83e3&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_) | X1
+[Bateria Li-Po 7,4v 300mAh](https://hobbyking.com/es_es/turnigy-nano-tech-300mah-2s-45-90c-lipo-pack.html?countrycode=ES&gclid=Cj0KCQjwo-aCBhC-ARIsAAkNQit6YcuRo1StAD3ufEV43FD_Sv0yGTwpcxvwnYc1tI2yqc1Vh2glu2kaArKzEALw_wcB&gclsrc=aw.ds) | x1
+[Fuente de alimentacion regulable DC-DC LM2596](https://es.aliexpress.com/item/4000064597454.html?spm=a2g0o.productlist.0.0.3a337cd1Sf4trw&algo_pvid=8193faed-0f85-4e60-8bdc-c51024a14786&algo_expid=8193faed-0f85-4e60-8bdc-c51024a14786-1&btsid=2100bddd16183030584366774eb763&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_) | x1
+[Interruptor ON - OFF](https://es.aliexpress.com/item/33012530737.html?spm=a2g0o.productlist.0.0.524f4324izZir6&algo_pvid=5ac6ba28-3fd4-4be5-974a-6033bd87c371&algo_expid=5ac6ba28-3fd4-4be5-974a-6033bd87c371-16&btsid=0b0a0ac216183032573301011eaabc&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_) | x1
+
+
+
