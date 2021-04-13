@@ -18,5 +18,8 @@ Materiales | Cantidad
 [Fuente de alimentacion regulable DC-DC LM2596](https://es.aliexpress.com/item/4000064597454.html?spm=a2g0o.productlist.0.0.3a337cd1Sf4trw&algo_pvid=8193faed-0f85-4e60-8bdc-c51024a14786&algo_expid=8193faed-0f85-4e60-8bdc-c51024a14786-1&btsid=2100bddd16183030584366774eb763&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_) | x1
 [Interruptor ON - OFF](https://es.aliexpress.com/item/33012530737.html?spm=a2g0o.productlist.0.0.524f4324izZir6&algo_pvid=5ac6ba28-3fd4-4be5-974a-6033bd87c371&algo_expid=5ac6ba28-3fd4-4be5-974a-6033bd87c371-16&btsid=0b0a0ac216183032573301011eaabc&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_) | x1
 [Conector USB hembra](https://es.aliexpress.com/item/32265708803.html?spm=a2g0o.productlist.0.0.b8645ecbIbHbwM&algo_pvid=67d503b7-de3c-40d4-9d07-8399bc2f8311&algo_expid=67d503b7-de3c-40d4-9d07-8399bc2f8311-2&btsid=0b0a0ac216183082606417298eaa9b&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_) | x1
+[Protoboard 400 pines](https://es.aliexpress.com/item/32430469610.html?spm=a2g0o.productlist.0.0.402f14b08J3tPc&algo_pvid=21b364e5-6668-4fd0-865b-a63ee596c3be&algo_expid=21b364e5-6668-4fd0-865b-a63ee596c3be-0&btsid=2100bb4c16183085169765997e95f7&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_) | x1
+[Sensor optico CNY70](https://es.aliexpress.com/item/4000621831118.html?spm=a2g0o.productlist.0.0.2a075a7dN8QJ7y&algo_pvid=ae50bb66-f49d-48b5-ab2a-ff6b784eac10&algo_expid=ae50bb66-f49d-48b5-ab2a-ff6b784eac10-0&btsid=2100bdd016183085625588297ef2db&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_) | x4
+
 
 
