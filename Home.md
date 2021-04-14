@@ -27,6 +27,12 @@ Materiales | Cantidad
 [Protoboard 400 pines](https://es.aliexpress.com/item/32430469610.html?spm=a2g0o.productlist.0.0.402f14b08J3tPc&algo_pvid=21b364e5-6668-4fd0-865b-a63ee596c3be&algo_expid=21b364e5-6668-4fd0-865b-a63ee596c3be-0&btsid=2100bb4c16183085169765997e95f7&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_) | x1
 [Sensor óptico CNY70](https://es.aliexpress.com/item/4000621831118.html?spm=a2g0o.productlist.0.0.2a075a7dN8QJ7y&algo_pvid=ae50bb66-f49d-48b5-ab2a-ff6b784eac10&algo_expid=ae50bb66-f49d-48b5-ab2a-ff6b784eac10-0&btsid=2100bdd016183085625588297ef2db&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_) | x4
 [Diodo 1N4006](https://es.aliexpress.com/item/1005001442602951.html?spm=a2g0o.productlist.0.0.47301232NbhVWi&algo_pvid=5482ae38-425b-41bc-8190-cf401522093d&algo_expid=5482ae38-425b-41bc-8190-cf401522093d-1&btsid=0b0a187b16183109058487364e486c&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_) | x3
-### Esquema eléctrico
 
-## Programa 
+## 1- Conceptos de la Electrónica Digital
+>### 1.1.- Introduccion
+>>La electrónica digital, o también conocida como electrónica discreta es un campo de la electrónica el cual trabaja mediante estados, también conocidos como bits. Aunque generalmente se dice que en digital tan solo se trabaja mediante los valores 0 y 1, podemos obtener más valores los cuales son generados mediante agrupaciones de bits.
+>### 1.2.- Señal digital y analógica
+>> Una magnitud analógica es aquella que toma valores continuos. Una magnitud digital es aquella que toma un conjunto de valores discretos. Es decir los valores que podemos encontrar en nuestra vida cotidiana(temperatura, sonido...) son valores analógicos pero esos valores pueden ser convertidos en digitales para una transmisión con menos pérdida.
+Las señales digitales tienen un rango de dos valores, cero o uno, a cada dígito digital se le conoce como bit, y combinando diferentes bits podemos conseguir todos los valores que queramos
+
+
