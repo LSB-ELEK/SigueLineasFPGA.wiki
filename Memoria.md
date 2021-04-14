@@ -52,4 +52,5 @@ Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendr�
 >>>La tecnología TTL usa resistencias, diodos y transistores bipolares para obtener funciones lógicas. Como se puede observar en la tabla, la tecnología TTL considera un 0 lógico (LOW) al rango de tensión que se sitúa entre 0V y 0.8V, como un 1 lógico (HIGH) al rango de tensión que está entre 2V y 5V. Hay un rango de tensión 0.8V a 2V el cual no se considera ni como HIGH ni cómo LOW. Por lo que a la hora de trabajar con esta tecnología debemos evitar ese rango de tensión.
 >>### 1.10.2.- CMOS (“Semiconductor complementario de óxido metálico”)
 >>>La tecnología CMOS utiliza transistores de efecto de campo (mosfet), los cuales son de tipo PMOS y NMOS. Esta tecnología reconoce como LOW los valores de tensión entre 0V y 1.5V, y reconoce como HIGH.
-
+>## 1.11.- Biestables
+>>
