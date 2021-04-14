@@ -12,6 +12,35 @@ Las señales digitales tienen un rango de dos valores, cero o uno, a cada dígit
 Los niveles lógicos son los niveles de tensión que se utilizan para representar el 1 lógico (HIGH) y el 0 lógico. Como se puede observar en la foto, cada tecnología tiene diferentes rangos de tensión. 
 >## 1.6.- Ondas digitales
 >>Las ondas digitales están formadas por impulsos, y representan los diferentes estados de la señal durante el tiempo. En la primera subida de la onda, podemos observar el impulso positivo que se genera cuando la tensión pasa de su estado “LOW” hasta el estado “HIGH”, a ese cambio de estado le llamamos impulso, y puede ser tanto como positivo como negativo.  
-Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendrá que estar en “LOW” y el estado siguiente estará en “HIGH”. Para un impulso negativo el estado anterior será “HIGH” y el estado posterior será “LOW”.
-
+Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendrá que estar en “LOW” y el estado siguiente estará en “HIGH”. Para un impulso negativo el estado anterior será “HIGH” y el estado posterior será “LOW”.  
+>>(IMAGEN)  
+>>La mayoría de las ondas que se pueden encontrar en los sistemas digitales están formadas por series de impulsos. Esas series de impulsos pueden ser tanto como periódicas como no periódicas. Al tiempo que tarda la onda en repetirse se le llama periodo y se suele representar mediante la letra “T”, y la de veces que se repite la onda en 1 segundo se le llama frecuencia y se representa mediante la letra “f”.
+>## 1.7.-Transferencia de datos y almacenamiento de datos
+>>Los datos, son grupos de bits que transmiten información. Entre algunas de las ventajas más importantes de la electrónica digital frente a la analógica está la transferencia y almacenamiento de datos, la información que transportamos mediante la electrónica digital es más ligera y menos tolerante a ser distorsionada.  
+>>El almacenamiento es una función muy importante y útil en los circuitos digitales, y su propósito es el de guardar los datos. Hay memorias de almacenamiento temporal (Memorias RAM) y de almacenamiento permanente (CD).
+>## 1.8.- Puertas lógicas, simplificación y la tabla de la verdad.
+>>Las puertas lógicas son elementos que se utilizan en los circuitos digitales, los cuales están basados en la álgebra booleana. Las puertas lógicas necesitan una, dos o más señales en la  entrada para poder funcionar y según la señal que reciban y la puerta lógica que se esté usando la salida variará. Las puertas lógicas más básicas son las puertas AND, NOT y OR, aunque en realidad hay más. Combinando estas puertas lógicas se pueden formar circuitos digitales más complejos con los cuales podemos hacer diferentes funciones lógicas, como pueden ser las comparaciones, modificaciones, la codificación, la decodificación y el almacenamiento.  
+>>Las tablas de la verdad son una herramienta que utilizamos para saber la señal que conseguiremos en la salida dependiendo de la señal que metamos en la entrada.
+>>### Tipos de puertas lógicas  
+>>### 1.8.1.- AND
+>>> Como se puede observar la puerta “AND” aplica una multiplicación a las entradas que le metamos, por lo que solo tendremos un HIGH en la salida cuando las 2 entradas sean HIGH.  
+>>> (IMAGEN)  
+>>### 1.8.2.- OR
+>>> La puerta “OR”  tan solo necesita que una de las entradas sea HIGH para obtener un HIGH en la salida. Este tipo de puerta, aplica una suma booleana.  
+>>> (IMAGEN)  
+>>### 1.8.3.- NOT
+>>> La puerta NOT es un inversor lógico, por lo que un HIGH en la entrada se convertirá en LOW en la salida.
+>>> (IMAGEN)  
+>>### 1.8.4.- XOR
+>>> Con la puerta XOR (“Exclusive-OR”) tan solo tendremos un 1 como salida cuando una única entrada sea 1, por lo que cuando las dos entradas sean 0 tendremos 0 como salida y cuando las dos entradas sean 1 la salida también será 0.  
+>>> (IMAGEN)  
+>>### 1.8.5.- NAND
+>>> La puerta nand funciona como una puerta AND seguida de una puerta NOT.
+>>> (IMAGEN)  
+>>### 1.8.6.- NOR
+>>> Puerta OR con un inversor, por lo que tan solo será HIGH la salida cuando las dos entradas sean 0.
+>>> (IMAGEN)  
+>>### 1.8.7.- XNOR
+>>>La puerta XNOR es una puerta XOR seguida de un inversor. Por lo que la salida tan solo será HIGH cuando cuando las dos salidas sean HIGH o cuando las dos salidas sean LOW.
+>>> (IMAGEN) 
 
