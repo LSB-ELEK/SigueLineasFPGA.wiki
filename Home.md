@@ -8,8 +8,9 @@ Welcome to the SigueLineasFPGA wiki!
 Este proyecto tiene como objetivo hacer un robot siguelineas controlado mediante una placa FPGA. La placa que hemos usado es una [Icezum Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA)
 
 ## Herramientas utilizadas
-
+###* [Icestudio](https://github.com/FPGAwars/icestudio)
 Para el desarrollo del programa hemos utilizado [Icestudio](https://icestudio.io/#lk-download), que es un programa de software libre que tienen bastantes colecciones (librerías) y el cual es bastante intuitivo ya que en el se desarrolla mediante bloques. Para los esquemas eléctricos hemos usado Proteus 
+###* [Proteus](https://www.labcenter.com)
 
 ## Electrónica
 
