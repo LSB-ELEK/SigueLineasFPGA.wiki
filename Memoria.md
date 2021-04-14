@@ -23,7 +23,7 @@ Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendr�
 >>Las tablas de la verdad son una herramienta que utilizamos para saber la señal que conseguiremos en la salida dependiendo de la señal que metamos en la entrada.  
 >>#### Tipos de puertas lógicas  
 >>### 1.8.1.- AND
->>> Como se puede observar la puerta “AND” aplica una multiplicación a las entradas que le metamos, por lo que solo tendremos un HIGH en la salida cuando las 2 entradas sean HIGH.   
+>>> Como se puede observar la puerta “AND” aplica una multiplicación a las entradas que le metamos, por lo que solo tendremos un HIGH en la salida cuando las 2 entradas sean HIGH.  
 >>> (IMAGEN)  
 >>### 1.8.2.- OR
 >>> La puerta “OR”  tan solo necesita que una de las entradas sea HIGH para obtener un HIGH en la salida. Este tipo de puerta, aplica una suma booleana.  
@@ -35,13 +35,13 @@ Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendr�
 >>> Con la puerta XOR (“Exclusive-OR”) tan solo tendremos un 1 como salida cuando una única entrada sea 1, por lo que cuando las dos entradas sean 0 tendremos 0 como salida y cuando las dos entradas sean 1 la salida también será 0.  
 >>> (IMAGEN)  
 >>### 1.8.5.- NAND
->>> La puerta nand funciona como una puerta AND seguida de una puerta NOT.
+>>> La puerta NAND funciona como una puerta AND seguida de una puerta NOT.  
 >>> (IMAGEN)  
 >>### 1.8.6.- NOR
->>> Puerta OR con un inversor, por lo que tan solo será HIGH la salida cuando las dos entradas sean 0.
+>>> Puerta OR con un inversor, por lo que tan solo será HIGH la salida cuando las dos entradas sean 0.  
 >>> (IMAGEN)  
 >>### 1.8.7.- XNOR
->>>La puerta XNOR es una puerta XOR seguida de un inversor. Por lo que la salida tan solo será HIGH cuando cuando las dos salidas sean HIGH o cuando las dos salidas sean LOW.
+>>>La puerta XNOR es una puerta XOR seguida de un inversor. Por lo que la salida tan solo será HIGH cuando cuando las dos salidas sean HIGH o cuando las dos salidas sean LOW.  
 >>> (IMAGEN) 
 >## 1.9.- Sistemas combinacionales y secuenciales
 >>   
