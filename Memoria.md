@@ -21,7 +21,7 @@ Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendr�
 >## 1.8.- Puertas lógicas, simplificación y la tabla de la verdad.
 >>Las puertas lógicas son elementos que se utilizan en los circuitos digitales, los cuales están basados en la álgebra booleana. Las puertas lógicas necesitan una, dos o más señales en la  entrada para poder funcionar y según la señal que reciban y la puerta lógica que se esté usando la salida variará. Las puertas lógicas más básicas son las puertas AND, NOT y OR, aunque en realidad hay más. Combinando estas puertas lógicas se pueden formar circuitos digitales más complejos con los cuales podemos hacer diferentes funciones lógicas, como pueden ser las comparaciones, modificaciones, la codificación, la decodificación y el almacenamiento.  
 >>Las tablas de la verdad son una herramienta que utilizamos para saber la señal que conseguiremos en la salida dependiendo de la señal que metamos en la entrada.
->>### Tipos de puertas lógicas  
+>> Tipos de puertas lógicas  
 >>### 1.8.1.- AND
 >>> Como se puede observar la puerta “AND” aplica una multiplicación a las entradas que le metamos, por lo que solo tendremos un HIGH en la salida cuando las 2 entradas sean HIGH.  
 >>> (IMAGEN)  
