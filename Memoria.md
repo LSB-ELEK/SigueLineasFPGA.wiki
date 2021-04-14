@@ -20,8 +20,8 @@ Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendr�
 >>El almacenamiento es una función muy importante y útil en los circuitos digitales, y su propósito es el de guardar los datos. Hay memorias de almacenamiento temporal (Memorias RAM) y de almacenamiento permanente (CD).
 >## 1.8.- Puertas lógicas, simplificación y la tabla de la verdad.
 >>Las puertas lógicas son elementos que se utilizan en los circuitos digitales, los cuales están basados en la álgebra booleana. Las puertas lógicas necesitan una, dos o más señales en la  entrada para poder funcionar y según la señal que reciban y la puerta lógica que se esté usando la salida variará. Las puertas lógicas más básicas son las puertas AND, NOT y OR, aunque en realidad hay más. Combinando estas puertas lógicas se pueden formar circuitos digitales más complejos con los cuales podemos hacer diferentes funciones lógicas, como pueden ser las comparaciones, modificaciones, la codificación, la decodificación y el almacenamiento.  
->>Las tablas de la verdad son una herramienta que utilizamos para saber la señal que conseguiremos en la salida dependiendo de la señal que metamos en la entrada.
->> Tipos de puertas lógicas  
+>>Las tablas de la verdad son una herramienta que utilizamos para saber la señal que conseguiremos en la salida dependiendo de la señal que metamos en la entrada.  
+>>#### Tipos de puertas lógicas  
 >>### 1.8.1.- AND
 >>> Como se puede observar la puerta “AND” aplica una multiplicación a las entradas que le metamos, por lo que solo tendremos un HIGH en la salida cuando las 2 entradas sean HIGH.  
 >>> (IMAGEN)  
@@ -47,7 +47,7 @@ Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendr�
 >>   
 >## 1.10.- Circuitos integrados
 >>Un circuito integrado es un circuito electrónico montado sobre una pequeña placa de silicio. Todos los componentes que forman parte del circuito son un único chip. Gracias a su tamaño, su bajo coste y el bajo consumo de potencia que utilizan los circuitos integrados se han incorporado a los sistemas digitales con el paso del tiempo.  
->>### Tecnología de los circuitos integrados
+>>#### Tecnología de los circuitos integrados
 >>### 1.10.1.- TTL (“Lógica transistor a transistor”)
 >>>La tecnología TTL usa resistencias, diodos y transistores bipolares para obtener funciones lógicas. Como se puede observar en la tabla, la tecnología TTL considera un 0 lógico (LOW) al rango de tensión que se sitúa entre 0V y 0.8V, como un 1 lógico (HIGH) al rango de tensión que está entre 2V y 5V. Hay un rango de tensión 0.8V a 2V el cual no se considera ni como HIGH ni cómo LOW. Por lo que a la hora de trabajar con esta tecnología debemos evitar ese rango de tensión.
 >>### 1.10.2.- CMOS (“Semiconductor complementario de óxido metálico”)
