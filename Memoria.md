@@ -43,4 +43,13 @@ Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendr�
 >>### 1.8.7.- XNOR
 >>>La puerta XNOR es una puerta XOR seguida de un inversor. Por lo que la salida tan solo será HIGH cuando cuando las dos salidas sean HIGH o cuando las dos salidas sean LOW.
 >>> (IMAGEN) 
+>## 1.9.- Sistemas combinacionales y secuenciales
+>>   
+>## 1.10.- Circuitos integrados
+>>Un circuito integrado es un circuito electrónico montado sobre una pequeña placa de silicio. Todos los componentes que forman parte del circuito son un único chip. Gracias a su tamaño, su bajo coste y el bajo consumo de potencia que utilizan los circuitos integrados se han incorporado a los sistemas digitales con el paso del tiempo.  
+>>### Tecnología de los circuitos integrados
+>>### 1.10.1.- TTL (“Lógica transistor a transistor”)
+>>>La tecnología TTL usa resistencias, diodos y transistores bipolares para obtener funciones lógicas. Como se puede observar en la tabla, la tecnología TTL considera un 0 lógico (LOW) al rango de tensión que se sitúa entre 0V y 0.8V, como un 1 lógico (HIGH) al rango de tensión que está entre 2V y 5V. Hay un rango de tensión 0.8V a 2V el cual no se considera ni como HIGH ni cómo LOW. Por lo que a la hora de trabajar con esta tecnología debemos evitar ese rango de tensión.
+>>### 1.10.2.- CMOS (“Semiconductor complementario de óxido metálico”)
+>>>La tecnología CMOS utiliza transistores de efecto de campo (mosfet), los cuales son de tipo PMOS y NMOS. Esta tecnología reconoce como LOW los valores de tensión entre 0V y 1.5V, y reconoce como HIGH.
 
