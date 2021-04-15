@@ -104,7 +104,7 @@ Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendr�
 >    + Son grupos de puertas lógicas que forman parte de los circuitos lógicos y permiten realizar operaciones lógicas.
 >- Interconexiones programables:
 >    + Las interconexiones programables proporcionan conexión entre los bloques lógicos y las entradas y salidas del FPGA.
->## 2.1. -  Icezum Alhambra II
+>## 2.1. -  [Icezum Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA)
 >> (IMAGEN)  
 >> Características técnicas de Alhambra II FPGA board:
 >>>- FPGA development board (iCE40HX4K-TQ144 from lattice)
@@ -124,4 +124,7 @@ Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendr�
 >>>- 8 LEDs para propósitos generales (LEDs de usuarios)
 >>>- 2 botones para propósitos generales
 >>>- Memoria flash de 4MB
+>>### 2.2. - [Icestudio](https://github.com/FPGAwars/icestudio)  
+>>> Icestudio es un IDE gráfico creado por Jesús Arroyo para FPGA abierto. Incluye configuración de controladores, instalación de cadena de herramientas, diseño gráfico, compilación, verificación y carga en la placa de hardware FPGA.  
+>>>Es compatible con diferentes kits FPGA: IceZum Alhambra, iCEStick, TinyFPGA,…  
 
