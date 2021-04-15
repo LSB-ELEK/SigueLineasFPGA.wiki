@@ -62,7 +62,32 @@ Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendr�
 >>### 1.10.2.- CMOS (“Semiconductor complementario de óxido metálico”)
 >>>La tecnología CMOS utiliza transistores de efecto de campo (mosfet), los cuales son de tipo PMOS y NMOS. Esta tecnología reconoce como LOW los valores de tensión entre 0V y 1.5V, y reconoce como HIGH.
 >## 1.11.- Biestables
->>
+>>El Biestable es un circuito de almacenamiento temporal. Como dice su nombre tiene 2 estados estables, que son el 0 y 1 lógico. Los biestables pueden ser síncronos y asíncronos.  
+>>### 1.11.1.- Biestables Síncronos
+>>> Los biestables síncronos son aquellos circuitos que funcionan con un reloj, y la señal de salida será dependiente del reloj. El dato a almacenar en el biestable no se puede realizar en cualquier momento, por lo que para almacenar el dato el reloj deberá estar en el nivel lógico adecuado, al contrario que en los asíncronos que el dato se puede guardar en cualquier momento. Los biestables síncronos pueden activarse por nivel (latch), o por flanco(flip-flop).  
+>>>Tipos de biestables Síncronos:  
+>>>#### 1.11.1.1.- Biestable D Síncrono
+>>>> El biestable D síncrono es un tipo de báscula que se utiliza para almacenar datos. En el caso del biestable de la imagen, se puede observar como en el pin del reloj tiene un pico con un circulo detras, eso significa que el dato cambiará cuando el reloj tenga un flanco negativo, si no tuviera el círculo cambiaria mediante flancos positivos.  
+>>>> (IMAGEN)  
+>>>> Como se puede observar en este gráfico, es un biestable D que se activa por un flanco negativo, ya que el estado de la salida cambia cuando el reloj cambia del estado 1 al estado 0.  
+>>>> (IMAGEN)  
+>>>#### 1.11.1.2.- Biestable T Síncrono
+>>>> El biestable T o también conocido como el biestable Toggle es un tipo de báscula que se suele utilizar como divisor de frecuencia. El biestable T cambia de estado cada vez que el reloj está en el nivel adecuado y la entrada T = 1, si T = 0 la memoria mantiene la información anterior.  
+>>>> (IMAGEN)  
+>>### 1.11.2.- Biestables Asíncronos
+>>> En los biestables asíncronos los cambios se producen en el momento que las entradas RS y JK cambien. Al contrario que en los biestables síncronos, el bit que queremos almacenar se puede guardar en el momento que queramos, y para eso debemos cambiar la señal de entrada.  
+>>>#### 1.11.2.1.- Biestable RS
+>>>> Como representa la tabla de la verdad para que la salida sea 1 set tiene que estar en 1 y reset en 0. En este biestable nunca puede pasar que Set y Reset tengan como estado 1. 
+>>>>- R = Reset  
+>>>>- S = Set
+>>>>- Q = Out   
+>>>> (IMAGEN)  
+>>>#### 1.11.2.2.- Biestable JK
+>>>> El biestable JK funciona como un biestable RS pero con la diferencia de que en el caso en el que J = 1 y K = 1 la salida será = 0  
+>>>>- J = Set  
+>>>>- K = Reset  
+>>>>- Q = Out  
+>>>> (IMAGEN)  
 >## 1.12.- Elementos electronica digital
 >>- Multiplexor: Es un dispositivo que permite seleccionar entre varias señales haciendo así que de un solo cable de salida puedas sacar diferentes señales.  
 >> (IMAGEN)  
