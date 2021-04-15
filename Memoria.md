@@ -22,7 +22,7 @@ Los niveles lógicos son los niveles de tensión que se utilizan para representa
 >## 1.6.- Ondas digitales
 >>Las ondas digitales están formadas por impulsos, y representan los diferentes estados de la señal durante el tiempo. En la primera subida de la onda, podemos observar el impulso positivo que se genera cuando la tensión pasa de su estado “LOW” hasta el estado “HIGH”, a ese cambio de estado le llamamos impulso, y puede ser tanto como positivo como negativo.  
 Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendrá que estar en “LOW” y el estado siguiente estará en “HIGH”. Para un impulso negativo el estado anterior será “HIGH” y el estado posterior será “LOW”.  
->>(IMAGEN)  
+>>![](https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/01.Grafico_flancos_ondas_digitales.png)  
 >>La mayoría de las ondas que se pueden encontrar en los sistemas digitales están formadas por series de impulsos. Esas series de impulsos pueden ser tanto como periódicas como no periódicas. Al tiempo que tarda la onda en repetirse se le llama periodo y se suele representar mediante la letra “T”, y la de veces que se repite la onda en 1 segundo se le llama frecuencia y se representa mediante la letra “f”.
 >## 1.7.-Transferencia de datos y almacenamiento de datos
 >>Los datos, son grupos de bits que transmiten información. Entre algunas de las ventajas más importantes de la electrónica digital frente a la analógica está la transferencia y almacenamiento de datos, la información que transportamos mediante la electrónica digital es más ligera y menos tolerante a ser distorsionada.  
