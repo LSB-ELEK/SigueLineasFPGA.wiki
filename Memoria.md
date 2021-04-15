@@ -7,6 +7,15 @@ Las señales digitales tienen un rango de dos valores, cero o uno, a cada dígit
 >## 1.3.- Dígitos Binario
 >> En binario, como hemos mencionado anteriormente se trabaja con 1 y 0, a cada dígito se le llama bit. En los circuitos digitales, normalmente al valor 1 se le considera como el nivel de tensión más elevado, y al valor 0 al nivel de tensión más bajo. 
 >## 1.4- Algebra booleana
+>>El álgebra de Boole está formada por un conjunto de variables Booleanas, 0 y 1 abierto o cerrado, encendido o apagado, etc. Sirve para hacer cálculos en binario.  
+>>Tiene diferentes definiciones como:  
+>>>- Un literal (L) es una variable o su negada. Existen dos tipos: literales con signo positivo cuando representan el valor ‘1’
+>>>- Una cláusula (C) está formada por un conjunto de literales enlazados mediante conectivas lógicas.
+>>>- Una fórmula lógica (ϕ) está formada por conjuntos de cláusulas enlazadas mediante conectivas lógicas.
+>> El álgebra de Boole está definido por 3 operaciones básicas: 
+>>>- Complemento, es el negado de la función: y = a negada
+>>>- Suma (OR), se representa con: y = a + b
+>>>- Producto (AND), se representa con: y = a · b
 >## 1.5.- Niveles lógicos
 >> Hay 2 sistemas para representar los niveles lógicos en la electrónica digital, a estos se le denomina lógica negativa y lógica positiva, aunque la que usaremos normalmente será la positiva. La diferencia entre estos dos sistemas está en que casos se considera HIGH o LOW. En la lógica negativa se considera LOW cuando tenemos un 1 en la salida, al contrario que en la positiva.  
 Los niveles lógicos son los niveles de tensión que se utilizan para representar el 1 lógico (HIGH) y el 0 lógico. Como se puede observar en la foto, cada tecnología tiene diferentes rangos de tensión. 
