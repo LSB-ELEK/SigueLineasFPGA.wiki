@@ -53,7 +53,8 @@ Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendr�
 >>>La puerta XNOR es una puerta XOR seguida de un inversor. Por lo que la salida tan solo será HIGH cuando cuando las dos salidas sean HIGH o cuando las dos salidas sean LOW.  
 >>> (IMAGEN) 
 >## 1.9.- Sistemas combinacionales y secuenciales
->>   
+>> Los sistemas combinacionales están formados por un conjunto de compuertas interconectadas cuya salida, en un momento dado, está únicamente en función de cómo esté la entrada en ese mismo momento. Uno de los ejemplos típicos del circuito combinacional es el decodificador que se utiliza para transformar los datos del código binario en los datos del código decimal.  
+>> Los sistemas secuenciales en cambio no sólo están únicamente en función de la entrada en el momento, sino que también de las entradas y las salidas anteriores o de las memorias que pueda tener guardadas.   
 >## 1.10.- Circuitos integrados
 >>Un circuito integrado es un circuito electrónico montado sobre una pequeña placa de silicio. Todos los componentes que forman parte del circuito son un único chip. Gracias a su tamaño, su bajo coste y el bajo consumo de potencia que utilizan los circuitos integrados se han incorporado a los sistemas digitales con el paso del tiempo.  
 >>#### Tecnología de los circuitos integrados
