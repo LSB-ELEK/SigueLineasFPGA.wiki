@@ -63,3 +63,39 @@ Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendr�
 >>>La tecnología CMOS utiliza transistores de efecto de campo (mosfet), los cuales son de tipo PMOS y NMOS. Esta tecnología reconoce como LOW los valores de tensión entre 0V y 1.5V, y reconoce como HIGH.
 >## 1.11.- Biestables
 >>
+>## 1.12.- Elementos electronica digital
+>>- Multiplexor: Es un dispositivo que permite seleccionar entre varias señales haciendo así que de un solo cable de salida puedas sacar diferentes señales.  
+>> (IMAGEN)  
+>>- Demultiplexor: Hace la función inversa al multiplexor, es decir, pasa de una entrada a 8 salidas dependiendo del selector.  
+>> (IMAGEN)  
+>>- Codificador: Un codificador es un circuito combinacional con un conjunto de entradas (2N) y un número de salidas N cuyo propósito es mostrar en la salida el código binario correspondiente a la entrada activada.  
+>> (IMAGEN)  
+>>- Decodificador: Un decodificador es un circuito lógico que, mediante varias entradas y salidas, transforma una entrada codificada en un código, en una salida codificada en otro código distinto.Generalmente, el código de entrada tiene una cantidad menor de bits que el código de salida.  
+>> (IMAGEN)  
+# 2- FPGA
+> Una FPGA es una matriz de puertas lógicas programable, lo que significa que es un elemento electrónico el cual se puede programar mediante un lenguaje de método descriptivo. Los tres elementos básicos que forman una FPGA son el bloque lógico, la interconexiones programables y los bloques de entrada y salida.  
+>- Bloque Lógico:
+>    + Son grupos de puertas lógicas que forman parte de los circuitos lógicos y permiten realizar operaciones lógicas.
+>- Interconexiones programables:
+>    + Las interconexiones programables proporcionan conexión entre los bloques lógicos y las entradas y salidas del FPGA.
+>## 2.1. -  Icezum Alhambra II
+>> (IMAGEN)  
+>> Características técnicas de Alhambra II FPGA board:
+>>>- FPGA development board (iCE40HX4K-TQ144 from lattice)
+>>>- Hardware abierto
+>>>- Compatible con el icestorm toolchain que es open source y con Icestudio
+>>>- Mismos pines que un Arduino Uno
+>>>- Reutilizable con la mayoría de los shields disponibles
+>>>- Control de robots/printbots desde una FPGA
+>>>- Oscilador 12 MHZ MEMS
+>>>- Interruptor ON/OFF
+>>>- Alimentación USB. Dos conectores. Hasta 4.8A
+>>>- Boot pins en frío accesibles desde el GPIO
+>>>- Pines analógicos (a través del conversor i2c embeded A/D)
+>>>- 20 pines Input/output 3.3v (tolera 5v)
+>>>- Dispositivo FTDI 2232H USB que permite la programación FPGA y la interfaz UART a un PC
+>>>- Botón Reset
+>>>- 8 LEDs para propósitos generales (LEDs de usuarios)
+>>>- 2 botones para propósitos generales
+>>>- Memoria flash de 4MB
+
