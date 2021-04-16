@@ -110,7 +110,7 @@ Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendr�
 >    + Las interconexiones programables proporcionan conexión entre los bloques lógicos y las entradas y salidas del FPGA.
 > ![](https://raw.githubusercontent.com/LSB-ELEK/SigueLineasFPGA/main/img/26.fpga.png)
 >## 2.1. -  [Icezum Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA)
->> ![](https://raw.githubusercontent.com/LSB-ELEK/SigueLineasFPGA/main/img/27.alhambra_II.png)
+>> ![](https://raw.githubusercontent.com/LSB-ELEK/SigueLineasFPGA/main/img/27.alhambra_II.png)  
 >> Características técnicas de Alhambra II FPGA board:
 >>>- FPGA development board (iCE40HX4K-TQ144 from lattice)
 >>>- Hardware abierto
@@ -128,7 +128,7 @@ Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendr�
 >>>- Botón Reset
 >>>- 8 LEDs para propósitos generales (LEDs de usuarios)
 >>>- 2 botones para propósitos generales
->>>- Memoria flash de 4MB
+>>>- Memoria flash de 4MB  
 >> ![](https://raw.githubusercontent.com/LSB-ELEK/SigueLineasFPGA/main/img/28.alhambra_II_pinout.png)
 >>### 2.2. - [Icestudio](https://github.com/FPGAwars/icestudio)  
 >>> Icestudio es un IDE gráfico creado por Jesús Arroyo para FPGA abierto. Incluye configuración de controladores, instalación de cadena de herramientas, diseño gráfico, compilación, verificación y carga en la placa de hardware FPGA.  
