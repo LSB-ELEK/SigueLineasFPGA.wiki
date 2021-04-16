@@ -33,9 +33,9 @@ Materiales | Cantidad
 [Diodo 1N4006](https://es.aliexpress.com/item/1005001442602951.html?spm=a2g0o.productlist.0.0.47301232NbhVWi&algo_pvid=5482ae38-425b-41bc-8190-cf401522093d&algo_expid=5482ae38-425b-41bc-8190-cf401522093d-1&btsid=0b0a187b16183109058487364e486c&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_) | x3
 
 ### Esquema eléctrico
-      - Esquema eléctrico general
+      - [Esquema eléctrico general](https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/Schematics/proteus/sigue_lineas.pdsprj)
 ![Esquema eléctrico general](https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/Esquema_electrico_siguelineas.png?raw=true)
 
 
-      - Esquema eléctrico de los sensores ópticos
+      - [Esquema eléctrico de los sensores ópticos](https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/Schematics/proteus/sigue_lineas.pdsprj)
 ![Esquema eléctrico de los sensores opticos](https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/esquema_sensores_siguelineas.png?raw=true)
