@@ -108,7 +108,7 @@ Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendr�
 >    + Son grupos de puertas lógicas que forman parte de los circuitos lógicos y permiten realizar operaciones lógicas.
 >- Interconexiones programables:
 >    + Las interconexiones programables proporcionan conexión entre los bloques lógicos y las entradas y salidas del FPGA.
-> ![](https://raw.githubusercontent.com/LSB-ELEK/SigueLineasFPGA/main/img/26.fpga.png)
+> ![](https://raw.githubusercontent.com/LSB-ELEK/SigueLineasFPGA/main/img/26.fpga.png)  
 >## 2.1. -  [Icezum Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA)
 >> ![](https://raw.githubusercontent.com/LSB-ELEK/SigueLineasFPGA/main/img/27.alhambra_II.png)  
 >> Características técnicas de Alhambra II FPGA board:
