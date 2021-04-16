@@ -46,4 +46,4 @@ Materiales | Cantidad
 ![](https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/programa_icestudio.png?raw=true)
 A la hora de hacer el programa hemos utilizado diferentes librerías, como han podido ser la del PWM y la de los biestables. Hemos utilizado el PWM para regular la velocidad del motor, y los biestables para guardar los últimos estados de los sensores y en base a eso hacer que el siguelineas se mueva de una u otra manera cuando todos los sensores detecten blanco.
 
-<div class="pull-right"><right><img src="https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/esquema_sensores_siguelineas.png?raw=true"/><a href="https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/esquema_sensores_siguelineas.png?raw=true"></a></center></div>
+<div class="pull-right"><right><><img src="https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/esquema_sensores_siguelineas.png?raw=true"/><a href="https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/esquema_sensores_siguelineas.png?raw=true">width="100" height="100</a></center></div>
