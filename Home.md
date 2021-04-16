@@ -12,6 +12,8 @@ Este proyecto tiene como objetivo hacer un robot siguelíneas controlado mediant
 Para la programación de la [Alhambra II]() utilizamos este software libre, es muy intuitivo ya que funciona por bloques. Además hay multitud de colecciones que facilitan mucho su uso.
 * ### [Proteus](https://www.labcenter.com)
 Proteus es un software de diseño de PCB y simulación de circuitos.
+* ### [Trello](https://www.trello.com)
+Trello es un software y página web que se usa para organizar y administrar proyectos.
 
 ## Electrónica
 
