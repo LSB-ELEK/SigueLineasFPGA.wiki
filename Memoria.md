@@ -33,7 +33,7 @@ Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendr�
 >>#### Tipos de puertas lógicas  
 >>### 1.8.1.- AND
 >>> Como se puede observar la puerta “AND” aplica una multiplicación a las entradas que le metamos, por lo que solo tendremos un HIGH en la salida cuando las 2 entradas sean HIGH.  
->>> ![](https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/02.and_gate.pn | width=100)
+>>> ![](https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/02.and_gate.png | width=100)
 
 
 >>### 1.8.2.- OR
