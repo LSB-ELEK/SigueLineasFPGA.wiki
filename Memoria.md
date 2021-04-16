@@ -130,7 +130,8 @@ Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendr�
 >>>- 2 botones para propósitos generales
 >>>- Memoria flash de 4MB  
 >> ![](https://raw.githubusercontent.com/LSB-ELEK/SigueLineasFPGA/main/img/28.alhambra_II_pinout.png)
->>### 2.2. - [Icestudio](https://github.com/FPGAwars/icestudio)  
->>> Icestudio es un IDE gráfico creado por Jesús Arroyo para FPGA abierto. Incluye configuración de controladores, instalación de cadena de herramientas, diseño gráfico, compilación, verificación y carga en la placa de hardware FPGA.  
->>>Es compatible con diferentes kits FPGA: IceZum Alhambra, iCEStick, TinyFPGA,…  
+>### 2.2. - [Icestudio](https://github.com/FPGAwars/icestudio)  
+>> Icestudio es un IDE gráfico creado por Jesús Arroyo para FPGA abierto. Incluye configuración de controladores, instalación de cadena de herramientas, diseño gráfico, compilación, verificación y carga en la placa de hardware FPGA.  
+>> Es compatible con diferentes kits FPGA: IceZum Alhambra, iCEStick, TinyFPGA,…  
+>> ![](https://raw.githubusercontent.com/LSB-ELEK/SigueLineasFPGA/main/img/Entorno%20Icestudio.PNG)
 
