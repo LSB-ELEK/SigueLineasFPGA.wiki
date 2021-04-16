@@ -41,3 +41,7 @@ Materiales | Cantidad
 [Esquema eléctrico de los sensores ópticos](https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/Schematics/proteus/sigue_lineas.pdsprj)
 
 ![Esquema eléctrico de los sensores opticos](https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/esquema_sensores_siguelineas.png?raw=true)
+
+### Programa de IceStudio
+![](https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/programa_icestudio.png?raw=true)
+
