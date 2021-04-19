@@ -1,11 +1,15 @@
 Welcome to the SigueLineasFPGA wiki!
 
-
-# Siguelineas con FPGA
+<!DOCTYPE HTML>
 <html>
-<iframe width="420" height="315"
-src=https://www.youtube.com/embed/Ej9Q-RxMVY8
-</iframe>
+  <body>
+    <div>
+      <a href="https://www.youtube.com/embed/Ej9Q-RxMVY8"></a>
+    </div>
+    <iframe title="YouTube video player" class="youtube-player" type="text/html" width="640" height="390" src="https://www.youtube.com/embed/qKxDzyHPo0o" frameborder="0" allowFullScreen></iframe>
+  </body>
+</html>
+# Siguelineas con FPGA
 
 ## Introducción
 
