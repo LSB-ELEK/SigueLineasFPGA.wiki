@@ -3,8 +3,7 @@ Welcome to the SigueLineasFPGA wiki!
 # Siguelineas con FPGA
 
 ## Introducción
-![https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/GIFSIGUELINEAS.gif?raw=true](Siguelineas Funcionando)
-Este proyecto tiene como objetivo hacer un robot siguelíneas controlado mediante una placa FPGA. La placa que hemos usado es una [Icezum Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA)
+<a href="https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/GIFSIGUELINEAS.gif?raw=true"><img src="![https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/GIFSIGUELINEAS.gif?raw=true" title="Gif Siguelineas"></a>>
 
 ## Herramientas utilizadas
 * ### [Icestudio](https://github.com/FPGAwars/icestudio)
