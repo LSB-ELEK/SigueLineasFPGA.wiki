@@ -52,3 +52,4 @@ Materiales | Cantidad
 ### [Programa de IceStudio](https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/IntentoDeAlgoFinal_V2.ice)
 ![](https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/programa_icestudio.png?raw=true)
 A la hora de hacer el programa hemos utilizado diferentes librerías, como han podido ser la del PWM y la de los biestables. Hemos utilizado el PWM para regular la velocidad del motor, y los biestables para guardar los últimos estados de los sensores y en base a eso hacer que el Siguelineas se mueva de una u otra manera cuando todos los sensores detecten blanco.
+[- Bloques que hemos utilizado](https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/Bloques%20diversos.rar)
