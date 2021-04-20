@@ -10,6 +10,8 @@ Welcome to the SigueLineasFPGA wiki!
 
 # Siguelineas con FPGA
 
+
+
 ## Introducción
 
 Este proyecto tiene como objetivo hacer un robot siguelíneas controlado mediante una placa FPGA. La placa que hemos usado es una [Icezum Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA)
