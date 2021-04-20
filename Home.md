@@ -3,8 +3,7 @@ Welcome to the SigueLineasFPGA wiki!
 # Siguelineas con FPGA
 
 ## Introducción
-<a href="https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/GIFSIGUELINEAS.gif?raw=true"><img src="![https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/GIFSIGUELINEAS.gif?raw=true" title="Gif Siguelineas"></a>>
-
+<a href="https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/GIFSIGUELINEAS.gif?raw=true"><img src="![https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/GIFSIGUELINEAS.gif?raw=true" title="Gif Siguelineas"></a>
 ## Herramientas utilizadas
 * ### [Icestudio](https://github.com/FPGAwars/icestudio)
 Para la programación de la [Alhambra II]() utilizamos este software libre, es muy intuitivo ya que funciona por bloques. Además hay multitud de colecciones que facilitan mucho su uso.
