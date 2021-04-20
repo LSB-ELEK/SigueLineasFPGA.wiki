@@ -1,10 +1,8 @@
 Welcome to the SigueLineasFPGA wiki!
 
-![https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/GIFSIGUELINEAS.gif?raw=true](Siguelineas Funcionando)
-
 # Siguelineas con FPGA
 
-
+![https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/GIFSIGUELINEAS.gif?raw=true](Siguelineas Funcionando)
 
 ## Introducción
 
