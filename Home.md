@@ -1,12 +1,6 @@
 Welcome to the SigueLineasFPGA wiki!
 
-<object width="425" height="350">
-  <param name="movie" value="https://www.youtube.com/embed/Ej9Q-RxMVY8" />
-  <param name="wmode" value="transparent" />
-  <embed src="https://www.youtube.com/embed/Ej9Q-RxMVY8"
-         type="application/x-shockwave-flash"
-         wmode="transparent" width="425" height="350" />
-</object>
+![https://github.com/LSB-ELEK/SigueLineasFPGA/blob/main/img/GIFSIGUELINEAS.gif?raw=true](Siguelineas Funcionando)
 
 # Siguelineas con FPGA
 
