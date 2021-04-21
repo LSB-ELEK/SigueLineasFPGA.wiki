@@ -203,6 +203,8 @@ Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendrÃ
 ***
 # 5- Lap Timer
 > Hemos diseÃ±ado y construido un cronometro de vueltas para obtener los tiempos en la carrera
-> (IMAGEN)  
+> ![](https://github.com/LSB-ELEK/Lap_Timer/blob/main/img/Lap%20Timer%20(1).jpg?raw=true)  
+> ![](https://github.com/LSB-ELEK/Lap_Timer/blob/main/img/Lap%20Timer%20(2).jpg?raw=true)  
+> ![](https://github.com/LSB-ELEK/Lap_Timer/blob/main/img/Lap%20Timer%20(3).jpg?raw=true)
 > Link del proyecto: https://github.com/LSB-ELEK/Lap_Timer  
 
