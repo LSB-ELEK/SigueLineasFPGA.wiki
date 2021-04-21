@@ -154,6 +154,12 @@ Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendr�
 >>
 ***
 # 3- Github
+> GitHub es una plataforma de desarrollo colaborativo para realizar proyectos. Este usa un sistema de control de versiones Git, es decir te deja revisar y realizar cambios entre tus archivos o programas, así como marcar o ver el estado de los mismos.  
+> Además, tiene un mecanismo de almacenamiento de los archivos, permitiendo editarlo desde el mismo sitio donde se guarda y teniendo un registro de todos los datos.  
+> Más allá de eso, te permite crear “organizaciones” dentro de la plataforma, grupos donde puedes invitar gente para desarrollar uno o varios proyectos. Estos mismos se guardan en repositorios, los cuales pueden hacerse públicos como privados para compartir o guardar información.  
+> (IMAGeN)
+> En este reto hemos utilizado [github](https://github.com/LSB-ELEK/SigueLineasFPGA) para alojar los archivos y para documentar nuestro trabajo
+> Enlace a nuestro GitHub: https://github.com/LSB-ELEK
 ***
 # 4- Trello
 > Trello es un software y página web que se usa para organizar y administrar proyectos, tanto en equipo como en solitario.  
