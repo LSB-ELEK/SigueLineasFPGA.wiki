@@ -114,7 +114,7 @@ Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendr�
 >>
 >>- Decodificador: Un decodificador es un circuito lógico que, mediante varias entradas y salidas, transforma una entrada codificada en un código, en una salida codificada en otro código distinto.Generalmente, el código de entrada tiene una cantidad menor de bits que el código de salida.  
 >><p style= "text-align: center"> <img src="https://raw.githubusercontent.com/LSB-ELEK/SigueLineasFPGA/main/img/25.decodificador.png">
-
+***
 # 2- FPGA
 > Una FPGA es una matriz de puertas lógicas programable, lo que significa que es un elemento electrónico el cual se puede programar mediante un lenguaje de método descriptivo. Los tres elementos básicos que forman una FPGA son el bloque lógico, la interconexiones programables y los bloques de entrada y salida.  
 >- Bloque Lógico:
@@ -150,10 +150,20 @@ Un impulso tiene dos flancos, para un impulso positivo el estado anterior tendr�
 >### 2.2. - [Icestudio](https://github.com/FPGAwars/icestudio)  
 >> Icestudio es un IDE gráfico creado por Jesús Arroyo para FPGA abierto. Incluye configuración de controladores, instalación de cadena de herramientas, diseño gráfico, compilación, verificación y carga en la placa de hardware FPGA.  
 >> Es compatible con diferentes kits FPGA: IceZum Alhambra, iCEStick, TinyFPGA,…  
->><p style= "text-align: center"> <img src="https://raw.githubusercontent.com/LSB-ELEK/SigueLineasFPGA/main/img/Entorno%20Icestudio.PNG">
+>><p style= "text-align: center"> <img src="https://raw.githubusercontent.com/LSB-ELEK/SigueLineasFPGA/main/img/Entorno%20Icestudio.PNG">  
 >>
->>
->>
->>
->>
+***
+# 3- Github
+***
+# 4- Trello
+> Trello es un software y página web que se usa para organizar y administrar proyectos, tanto en equipo como en solitario.  
+> Para este proyecto hemos decidido que sería una buena opción el probarlo para tener un planning general de lo que íbamos haciendo, así como para conversar entre nosotros sobre que iremos preparando y desarrollando. También lo usamos para saber cuando tendríamos que tenerlo terminado y quien se ocupa de cada tarea.  
+> Su uso es muy sencillo, creas un tablero donde insertas un par de listas y añades en ellas notas cortas sobre las tareas a realizar.  
+> (IMAGEN)  
+> Además de las funciones que hemos mencionado, puedes comentar cada nota para hacer saber al otro cualquier tipo de aviso o de mejora. Otro uso que se le puede dar es añadir archivos de Drive, Dropbox… para un fácil acceso a ellos.  
+> Aquí nuestro Trello: https://trello.com/b/Z8UsgEr0/siguelineas 
+***
+# 5- [Lap Timer](https://github.com/LSB-ELEK/Lap_Timer)
+> Hemos diseñado y construido un cronometro de vueltas para obtener los tiempos en la carrera
+
 
